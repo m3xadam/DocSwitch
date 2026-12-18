@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DocSwitch
 
 A free, browser-first document tools MVP built with React, Vite and pdf-lib.
@@ -37,3 +38,6 @@ All included conversions run in the browser. Files are not sent to a DocSwitch b
 - PDF to editable Word, PDF rendering to images, advanced compression, Office document conversions and batch workflows are not implemented yet.
 - Browser-only conversion is not a blanket guarantee that every file is safe. Only open files you trust.
 - The ad placeholder is visual only. No ad network is connected. Add ads only after the site has real content, a privacy policy, terms, and the relevant network approval.
+=======
+# DocSwitch
+>>>>>>> 853c8a36cb36aceab5ad1719722308e4adf3d0d1
