@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DocSwitch
 
 A free, browser-first document tools MVP built with React, Vite and pdf-lib.
