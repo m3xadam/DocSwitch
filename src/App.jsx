@@ -230,7 +230,12 @@ function App() {
         </div>
       </header>
 
-<main id="home">
+      <div className="ad-slot">
+        <span>ADVERTISEMENT</span>
+        <div id="docswitch-banner-ad"></div>
+      </div>
+
+      <main id="home">
         <section className="hero">
           <div className="eyebrow">
             <span className="eyebrow-dot" /> SIMPLE DOCUMENT TOOLS
@@ -441,12 +446,6 @@ function App() {
             </p>
           </div>
         </section>
-        
-      
-        <div className="ad-slot">
-          <span>ADVERTISEMENT</span>
-          <div id="docswitch-banner-ad"></div>
-        </div>
       </main>
       <footer>
         <a className="brand footer-brand" href="#home">
